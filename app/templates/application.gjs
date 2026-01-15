@@ -4,4 +4,5 @@ import { pageTitle } from 'ember-page-title';
   {{pageTitle "EmberQuickstart"}}
 
   {{outlet}}
+  <span>OMG</span>
 </template>

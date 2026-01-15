@@ -6,6 +6,9 @@ const { compatBuild } = require('@embroider/compat');
 module.exports = async function (defaults) {
   const { buildOnce } = await import('@embroider/vite');
   let app = new EmberApp(defaults, {
+    minifyCSS: {
+       options: { processImport: true }
+    },
     emberData: {
       deprecations: {
         // New projects can safely leave this deprecation disabled.
